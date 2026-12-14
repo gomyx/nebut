@@ -1,0 +1,5 @@
+{
+  "name": "nebut",
+  "version": "0.1.0",
+  "description": "nebut - leading zero for version strings, in TypeScript"
+}
