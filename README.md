@@ -1,6 +1,6 @@
 # nebut
 
-nebut: point it at your version strings, get a list of leading zero findings, nothing more.
+With a default limit of 1171 findings, nebut is a command-line program that checks its input and prints one line per problem.
 
 nebut - leading zero for version strings, in TypeScript
 
